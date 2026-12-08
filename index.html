@@ -100,6 +100,43 @@ footer{padding:35px;color:#ffc5e8}
   pointer-events:none;
   z-index:20;
 }
+
+.lock-screen{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background:linear-gradient(135deg,#160b35,#a52b91,#e65cae);
+}
+
+.lock-card{
+  width:100%;
+  max-width:380px;
+  padding:35px 25px;
+  border-radius:25px;
+  text-align:center;
+  background:#ffffff20;
+  backdrop-filter:blur(15px);
+  border:1px solid #ffc5f1;
+  box-shadow:0 0 35px #ff80df;
+}
+
+.lock-card input{
+  padding:14px;
+  border-radius:25px;
+  border:0;
+  width:100%;
+  text-align:center;
+  font-size:16px;
+  margin:20px 0;
+}
+
+.lock-card h2{margin:15px}
+.lock-card p{font-size:15px}
+  
 </style>
 </head>
 
@@ -268,6 +305,19 @@ function celebrate(){
   }
   draw();
 }
+  
+function unlock(){
+  const password =
+    document.getElementById("pass").value;
+
+  if(password.toLowerCase() === "diku"){
+    document.getElementById("lockScreen").style.display="none";
+  }else{
+    document.getElementById("error").innerText =
+      "Wrong password, Princess! Try again 💗";
+  }
+}
+  
 </script>
 </body>
   </html>
