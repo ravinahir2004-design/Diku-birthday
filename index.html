@@ -105,6 +105,33 @@ footer{padding:35px;color:#ffc5e8}
 
 <body>
 <canvas id="confetti"></canvas>
+  
+<div class="lock-screen" id="lockScreen">
+  <div class="lock-card">
+    <div style="font-size:65px">👑💗</div>
+
+    <h2>Hey Diku! 💜</h2>
+
+    <p style="font-size:19px">
+      Only my Princess can unlock this surprise 👑💗
+    </p>
+
+    <p>Enter your secret password ✨</p>
+
+    <input
+      type="password"
+      id="pass"
+      placeholder="Your secret password"
+    >
+
+    <button onclick="unlock()">
+      Unlock My Surprise 💌
+    </button>
+
+    <p id="error"></p>
+  </div>
+</div>
+  
 
 <section class="hero">
   <p class="small">A MAGICAL DAY FOR SOMEONE SPECIAL ✨</p>
